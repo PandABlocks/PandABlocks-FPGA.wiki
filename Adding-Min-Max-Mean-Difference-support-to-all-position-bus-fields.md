@@ -6,15 +6,15 @@ At present, COUNTER positions can produce Triggered or Difference over frame val
 
 Allow the following capture options for all fields:
 
-    No
-    Start (select outa in mode 0)
-    End (select outb in mode 0)
-    Difference (select outc in mode 0)
-    Sum (select outa, outb in mode 1)
-    Mean (select outa, outb + global frame_length in mode 1)
-    Min (select outc in mode 1)
-    Max (select outd in mode 1)
-    Min Max Mean (select outa, outb, outc, outd + global frame_length in mode 1)
+- No
+- Start (select outa in mode 0)
+- End (select outb in mode 0)
+- Difference (select outc in mode 0)
+- Sum (select outa, outb in mode 1)
+- Mean (select outa, outb + global frame_length in mode 1)
+- Min (select outc in mode 1)
+- Max (select outd in mode 1)
+- Min Max Mean (select outa, outb, outc, outd + global frame_length in mode 1)
 
 This requires more resources, and may limit our ability to port this to anything smaller than a Zynq 7030 in future.
 
