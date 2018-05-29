@@ -20,4 +20,6 @@ This requires more resources, and may limit our ability to port this to anything
 
 # Progress
 
-For discussion on 01/09/2017
+- For discussion on 01/09/2017
+- Agreed and implemented in pcap_unify_average branch
+- Will require a 1-0 breaking release of server and webserver, so due September
