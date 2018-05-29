@@ -9,6 +9,4 @@ Make the following changes:
 
 # Progress
 
-- For discussion on 01/09/2017
-- Decided that myhdl is a deadend, but autogeneration is a good idea
-- To start by autogenerating top.vhd
+- For discussion on 01/06/2018
