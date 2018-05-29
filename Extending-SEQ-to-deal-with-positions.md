@@ -86,3 +86,5 @@ For instance, a position compare on segments of a spiral with time based pulses 
 # Progress
 - For discussion on 01/09/2017
 - Soleil to send details about flyscan
+- Implemented in seq_pos branch
+- Reviewed by Soleil and merged into master
