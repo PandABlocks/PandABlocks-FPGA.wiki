@@ -9,3 +9,5 @@ Autogenerate these from the config definition. This will probably require ration
 # Progress
 
 - For discussion on 01/09/2017
+- Decided that myhdl is a deadend, but autogeneration is a good idea
+- To start by autogenerating top.vhd
