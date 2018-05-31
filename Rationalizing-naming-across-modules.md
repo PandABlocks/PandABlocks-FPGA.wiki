@@ -433,11 +433,14 @@ Make the following changes:
     -SFP
     +SFP1_EVR
     +SFP2_UDPTRIG
+    +SFP3_UDPTRIG
      ...
 
     -FMC
-    +FMC_24V
-    +FMC_ACQ427
+    +FMC_24VIN
+    +FMC_24VOUT
+    +FMC_AIN
+    +FMC_AOUT
     +FMC_LBACK
      ...
 
