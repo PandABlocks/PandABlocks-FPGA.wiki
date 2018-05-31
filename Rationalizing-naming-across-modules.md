@@ -6,7 +6,7 @@ There are a number of inconsistencies in naming across blocks. It would be good 
 
 Make the following changes:
 
-     *METADATA
+ *METADATA
     -    MODEL           string
     +    DESIGN          string
     -    YAML            multiline
@@ -300,13 +300,15 @@ Make the following changes:
     +    D               param       enum
     +        0   Value
     +        1   -Value
+    -    SCALE           param       enum
+    -        0   /1
+    -        1   /2
+    -        2   /4
+    -        3   /8
     +    FUNC            param       enum
     +        0   A+B+C+D
-         SCALE           param       enum
-             0   /1
-             1   /2
-             2   /4
-             3   /8
+    +        1   (A+B+C+D)/2
+    +        2   (A+B+C+D)/4
          OUT             pos_out
 
      COUNTER
@@ -453,7 +455,6 @@ Make the following changes:
              0   OK
              1   Accumulator overflow
              2   Divider retrigger
-
 
 # Progress
 
