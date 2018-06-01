@@ -462,3 +462,6 @@ Make the following changes:
 # Progress
 
 - For discussion on 01/06/2018
+- Change every param enum to have no spaces in it, lowercase_with_spaces
+- Divide by 3 in CALC block
+- Call them SFP1..SFP3
