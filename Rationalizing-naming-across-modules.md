@@ -6,7 +6,7 @@ There are a number of inconsistencies in naming across blocks. It would be good 
 
 Make the following changes:
 
- *METADATA
+     *METADATA
     -    MODEL           string
     +    DESIGN          string
     -    YAML            multiline
